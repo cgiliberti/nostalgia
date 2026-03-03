@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Retro Corporate Logos // 90s–00s Era</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=VT323&family=Share+Tech+Mono&display=swap');
+
+    :root {
+      --bg: #0d0d0d;
+      --surface: #111;
+      --border: #2a2a2a;
+      --accent: #c8a84b;
+      --accent-dim: #8a6f2e;
+      --text: #d4d4d4;
+      --muted: #666;
+      --green: #3a7a4a;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: 'Courier Prime', 'Courier New', monospace;
+      min-height: 100vh;
+      padding: 0 0 80px;
+    }
+
+    /* ── HEADER ─────────────────────────────── */
+    header {
+      border-bottom: 1px solid var(--border);
+      padding: 48px 40px 40px;
+      max-width: 1300px;
+      margin: 0 auto;
+    }
+
+    .header-eyebrow {
+      font-family: 'Share Tech Mono', monospace;
+      font-size: 11px;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 18px;
+    }
+
+    header h1 {
+      font-size: clamp(28px, 4vw, 52px);
+      font-weight: 700;
+      line-height: 1.1;
+      color: #f0ece0;
+      letter-spacing: -0.02em;
+    }
+
+    header h1 span {
+      color: var(--accent);
+    }
+
+    .header-meta {
+      margin-top: 20px;
+      display: flex;
+      gap: 32px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .header-meta p {
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.6;
+      max-width: 540px;
+    }
+
+    .header-tag {
+      display: inline-block;
+      font-family: 'Share Tech Mono', monospace;
+      font-size: 10px;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border: 1px solid var(--border);
+      color: var(--muted);
+      white-space: nowrap;
+    }
+
+    /* ── FILTERS ─────────────────────────────── */
+    .filters {
+      max-width: 1300px;
+      margin: 0 auto;
+      padding: 28px 40px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .filter-label {
+      font-family: 'Share Tech Mono', monospace;
+      font-size: 10px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-right: 8px;
+    }
+
+    .filter-btn {
+      background: none;
+      border: 1px solid var(--border);
+      color: var(--muted);
+      font-family: 'Share Tech Mono', monospace;
+      font-size: 10px;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      padding: 5px 12px;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+
+    .filter-btn:hover,
+    .filter-btn.active {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    /* ── GRID ─────────────────────────────────── */
+    .grid {
+      max-width: 1300px;
+      margin: 0 auto;
+      padding: 40px 40px 0;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+      gap: 1px;
+      background: var(--border);
+    }
+
+    /* ── CARD ─────────────────────────────────── */
+    .card {
+      background: var(--bg);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .logo-stage {
+      background: #f5f3ee;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 200px;
+      padding: 40px;
+      position: relative;
+    }
+
+    .logo-stage.dark-bg {
+      background: #1a1a1a;
+    }
+
+    .logo-stage.blue-bg {
+      background: #003366;
+    }
+
+    .logo-stage img {
+      max-width: 100%;
+      max-height: 120px;
+      object-fit: contain;
+    }
+
+    /* SVG logo fallback styles */
+    .logo-stage .logo-svg-wrapper {
+      max-width: 260px;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .logo-stage .logo-svg-wrapper img {
+      width: 100%;
+      height: auto;
+      max-height: 120px;
+    }
+
+    .era-badge {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      font-family: 'Share Tech Mono', monospace;
+      font-size: 9px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      padding: 3px 8px;
+      background: rgba(0,0,0,0.55);
+      color: var(--accent);
+      border: 1px solid rgba(200,168,75,0.3);
+    }
+
+    .card-body {
+      padding: 24px;
+      border-top: 1px solid var(--border);
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .card-sector {
+      font-family: 'Share Tech Mono', monospace;
+      font-size: 9px;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: var(--accent-dim);
+      margin-bottom: 8px;
+    }
+
+    .card-name {
+      font-size: 16px;
+      font-weight: 700;
+      color: #f0ece0;
+      margin-bottom: 4px;
+      letter-spacing: -0.01em;
+    }
+
+    .card-era {
+      font-family: 'Share Tech Mono', monospace;
+      font-size: 11px;
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+
+    .card-notes {
+      font-size: 12px;
+      line-height: 1.65;
+      color: var(--muted);
+      flex: 1;
+      margin-bottom: 20px;
+    }
+
+    .card-links {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .card-link {
+      font-family: 'Share Tech Mono', monospace;
+      font-size: 9px;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      padding: 5px 10px;
+      text-decoration: none;
+      border: 1px solid var(--border);
+      color: var(--muted);
+      transition: all 0.15s;
+      white-space: nowrap;
+    }
+
+    .card-link:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .card-link.primary {
+      border-color: var(--accent-dim);
+      color: var(--accent);
+    }
+
+    .card-link.primary:hover {
+      background: var(--accent);
+      color: #000;
+    }
+
+    /* ── FOOTER ──────────────────────────────── */
+    footer {
+      max-width: 1300px;
+      margin: 40px auto 0;
+      padding: 32px 40px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: gap;
+      gap: 16px;
+    }
+
+    footer p {
+      font-family: 'Share Tech Mono', monospace;
+      font-size: 10px;
+      letter-spacing: 0.1em;
+      color: var(--muted);
+    }
+
+    footer a {
+      color: var(--accent-dim);
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      color: var(--accent);
+    }
+
+    /* ── SCAN LINE OVERLAY ───────────────────── */
+    body::after {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background: repeating-linear-gradient(
+        to bottom,
+        transparent 0px,
+        transparent 3px,
+        rgba(0,0,0,0.04) 3px,
+        rgba(0,0,0,0.04) 4px
+      );
+      pointer-events: none;
+      z-index: 9999;
+    }
+
+    /* ── RESPONSIVE ──────────────────────────── */
+    @media (max-width: 600px) {
+      header, .filters, .grid, footer {
+        padding-left: 20px;
+        padding-right: 20px;
+      }
+      .grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="header-eyebrow">Design Reference Archive</div>
+  <h1>Corporate Identity<br><span>1990s – 2000s</span></h1>
+  <div class="header-meta">
+    <p>
+      Early-era logos sourced via the Wayback Machine and Wikimedia Commons.
+      Use these to study the visual language of the pre-flat-design era —
+      serifs, gradients, authority, and restraint.
+    </p>
+    <div style="display:flex; gap:8px; flex-wrap:wrap;">
+      <span class="header-tag">Finance</span>
+      <span class="header-tag">Consulting</span>
+      <span class="header-tag">Technology</span>
+      <span class="header-tag">Legal</span>
+    </div>
+  </div>
+</header>
+
+<div class="filters">
+  <span class="filter-label">Filter ↗</span>
+  <button class="filter-btn active" onclick="filterCards('all', this)">All</button>
+  <button class="filter-btn" onclick="filterCards('consulting', this)">Consulting</button>
+  <button class="filter-btn" onclick="filterCards('finance', this)">Finance</button>
+  <button class="filter-btn" onclick="filterCards('technology', this)">Technology</button>
+  <button class="filter-btn" onclick="filterCards('legal', this)">Legal</button>
+</div>
+
+<main class="grid" id="logo-grid">
+
+  <!-- ── APPLE ───────────────────────────────── -->
+  <article class="card" data-sector="technology">
+    <div class="logo-stage dark-bg">
+      <span class="era-badge">c. 1977 – 1999</span>
+      <div class="logo-svg-wrapper">
+        <img
+          src="https://upload.wikimedia.org/wikipedia/commons/8/84/Apple_Computer_Logo_rainbow.svg"
+          alt="Apple rainbow logo"
+          loading="lazy"
+        />
+      </div>
+    </div>
+    <div class="card-body">
+      <div class="card-sector">Technology</div>
+      <div class="card-name">Apple Computer</div>
+      <div class="card-era">Rainbow logo, 1977 – 1999</div>
+      <p class="card-notes">
+        Rob Janoff's six-stripe rainbow apple, retired when Jobs returned and
+        the monochrome era began with the iMac G3. The stripes run green →
+        yellow → orange → red → purple → blue. A symbol of playful,
+        humanistic computing before minimalism took hold.
+      </p>
+      <div class="card-links">
+        <a class="card-link primary" href="https://web.archive.org/web/19991001000000*/apple.com" target="_blank" rel="noopener">Wayback ↗</a>
+        <a class="card-link" href="https://commons.wikimedia.org/wiki/File:Apple_Computer_Logo_rainbow.svg" target="_blank" rel="noopener">Wikimedia</a>
+        <a class="card-link" href="https://upload.wikimedia.org/wikipedia/commons/8/84/Apple_Computer_Logo_rainbow.svg" target="_blank" rel="noopener">SVG ↓</a>
+      </div>
+    </div>
+  </article>
+
+  <!-- ── MICROSOFT ──────────────────────────── -->
+  <article class="card" data-sector="technology">
+    <div class="logo-stage" style="background:#fff;">
+      <span class="era-badge">c. 1987 – 2012</span>
+      <div class="logo-svg-wrapper">
+        <img
+          src="https://upload.wikimedia.org/wikipedia/commons/b/b6/Microsoft_logo_%281987%29.svg"
+          alt="Microsoft Pac-Man logo 1987"
+          loading="lazy"
+        />
+      </div>
+    </div>
+    <div class="card-body">
+      <div class="card-sector">Technology</div>
+      <div class="card-name">Microsoft</div>
+      <div class="card-era">"Pac-Man" logo, 1987 – 2012</div>
+      <p class="card-notes">
+        Designed by Scott Baker. The oblique Helvetica Italic Black wordmark
+        with its distinctive notched "O" (nicknamed the Pac-Man) outlasted
+        the entire Windows 95/98/XP/Vista era. The longest-running Microsoft
+        identity, spanning 25 years.
+      </p>
+      <div class="card-links">
+        <a class="card-link primary" href="https://web.archive.org/web/19991001000000*/microsoft.com" target="_blank" rel="noopener">Wayback ↗</a>
+        <a class="card-link" href="https://commons.wikimedia.org/wiki/File:Microsoft_logo_(1987).svg" target="_blank" rel="noopener">Wikimedia</a>
+        <a class="card-link" href="https://upload.wikimedia.org/wikipedia/commons/b/b6/Microsoft_logo_%281987%29.svg" target="_blank" rel="noopener">SVG ↓</a>
+      </div>
+    </div>
+  </article>
+
+  <!-- ── GOLDMAN SACHS ──────────────────────── -->
+  <article class="card" data-sector="finance">
+    <div class="logo-stage" style="background:#fff;">
+      <span class="era-badge">c. 1970 – 2020</span>
+      <div class="logo-svg-wrapper">
+        <img
+          src="https://upload.wikimedia.org/wikipedia/commons/1/1d/Goldman_Sachs_logo.svg"
+          alt="Goldman Sachs logo"
+          loading="lazy"
+        />
+      </div>
+    </div>
+    <div class="card-body">
+      <div class="card-sector">Finance</div>
+      <div class="card-name">Goldman Sachs</div>
+      <div class="card-era">Blue box wordmark, 1970 – 2020</div>
+      <p class="card-notes">
+        Developed by Lippincott in 1970. White serif lettering stacked two
+        lines inside a Pantone 280 blue square — unchanged for half a century.
+        One of the most studied examples of identity as institutional authority.
+        The 2024 rebrand dropped the box entirely.
+      </p>
+      <div class="card-links">
+        <a class="card-link primary" href="https://web.archive.org/web/19990101000000*/goldmansachs.com" target="_blank" rel="noopener">Wayback ↗</a>
+        <a class="card-link" href="https://commons.wikimedia.org/wiki/File:Goldman_Sachs_logo.svg" target="_blank" rel="noopener">Wikimedia</a>
+        <a class="card-link" href="https://upload.wikimedia.org/wikipedia/commons/1/1d/Goldman_Sachs_logo.svg" target="_blank" rel="noopener">SVG ↓</a>
+      </div>
+    </div>
+  </article>
+
+  <!-- ── JP MORGAN ───────────────────────────── -->
+  <article class="card" data-sector="finance">
+    <div class="logo-stage" style="background:#fff;">
+      <span class="era-badge">c. 2000 – 2008</span>
+      <div class="logo-svg-wrapper">
+        <img
+          src="https://upload.wikimedia.org/wikipedia/commons/a/af/J_P_Morgan_Logo_2008_1.svg"
+          alt="JP Morgan logo 2008"
+          loading="lazy"
+        />
+      </div>
+    </div>
+    <div class="card-body">
+      <div class="card-sector">Finance</div>
+      <div class="card-name">J.P. Morgan</div>
+      <div class="card-era">Post-merger wordmark, 2000 – 2008</div>
+      <p class="card-notes">
+        Following the 2000 merger of J.P. Morgan & Co. and Chase Manhattan,
+        this logo carried the institution through its modern investment banking
+        buildout. Cobalt blue custom sans-serif with the octagon herald —
+        projecting gravitas without serifs.
+      </p>
+      <div class="card-links">
+        <a class="card-link primary" href="https://web.archive.org/web/20010101000000*/jpmorgan.com" target="_blank" rel="noopener">Wayback ↗</a>
+        <a class="card-link" href="https://commons.wikimedia.org/wiki/File:J_P_Morgan_Logo_2008_1.svg" target="_blank" rel="noopener">Wikimedia</a>
+        <a class="card-link" href="https://upload.wikimedia.org/wikipedia/commons/a/af/J_P_Morgan_Logo_2008_1.svg" target="_blank" rel="noopener">SVG ↓</a>
+      </div>
+    </div>
+  </article>
+
+  <!-- ── MCKINSEY ────────────────────────────── -->
+  <article class="card" data-sector="consulting">
+    <div class="logo-stage" style="background:#fff;">
+      <span class="era-badge">Historical logo</span>
+      <div class="logo-svg-wrapper">
+        <img
+          src="https://upload.wikimedia.org/wikipedia/commons/e/e2/McKinsey_and_Company_Logo_1.svg"
+          alt="McKinsey and Company historical logo"
+          loading="lazy"
+        />
+      </div>
+    </div>
+    <div class="card-body">
+      <div class="card-sector">Consulting</div>
+      <div class="card-name">McKinsey &amp; Company</div>
+      <div class="card-era">Classic wordmark, 1990s – early 2000s</div>
+      <p class="card-notes">
+        McKinsey's identity has always been its name — no icon, no graphic
+        device. The 90s wordmark used a refined dark blue serif, projecting
+        quiet authority. The firm's visual restraint mirrors its culture:
+        substance over style.
+      </p>
+      <div class="card-links">
+        <a class="card-link primary" href="https://web.archive.org/web/19990101000000*/mckinsey.com" target="_blank" rel="noopener">Wayback ↗</a>
+        <a class="card-link" href="https://commons.wikimedia.org/wiki/File:McKinsey_and_Company_Logo_1.svg" target="_blank" rel="noopener">Wikimedia</a>
+        <a class="card-link" href="https://upload.wikimedia.org/wikipedia/commons/e/e2/McKinsey_and_Company_Logo_1.svg" target="_blank" rel="noopener">SVG ↓</a>
+      </div>
+    </div>
+  </article>
+
+  <!-- ── BAIN ────────────────────────────────── -->
+  <article class="card" data-sector="consulting">
+    <div class="logo-stage" style="background:#fff;">
+      <span class="era-badge">Historical logo</span>
+      <div class="logo-svg-wrapper">
+        <img
+          src="https://upload.wikimedia.org/wikipedia/commons/8/86/Bain_and_Company_Logo_1.svg"
+          alt="Bain and Company historical logo"
+          loading="lazy"
+        />
+      </div>
+    </div>
+    <div class="card-body">
+      <div class="card-sector">Consulting</div>
+      <div class="card-name">Bain &amp; Company</div>
+      <div class="card-era">Classic wordmark, 1990s – 2000s</div>
+      <p class="card-notes">
+        Bain's early identity leaned into a distinctive red — bold and
+        assertive for a firm known for its results-driven approach. The
+        wordmark favored a clean sans-serif over the serif tradition of its
+        peers, signalling a different temperament among the Big Three.
+      </p>
+      <div class="card-links">
+        <a class="card-link primary" href="https://web.archive.org/web/19990101000000*/bain.com" target="_blank" rel="noopener">Wayback ↗</a>
+        <a class="card-link" href="https://commons.wikimedia.org/wiki/File:Bain_and_Company_Logo_1.svg" target="_blank" rel="noopener">Wikimedia</a>
+        <a class="card-link" href="https://upload.wikimedia.org/wikipedia/commons/8/86/Bain_and_Company_Logo_1.svg" target="_blank" rel="noopener">SVG ↓</a>
+      </div>
+    </div>
+  </article>
+
+  <!-- ── BOSTON CONSULTING GROUP ────────────── -->
+  <article class="card" data-sector="consulting">
+    <div class="logo-stage" style="background:#fff;">
+      <span class="era-badge">Pre-2018 logo</span>
+      <div class="logo-svg-wrapper">
+        <img
+          src="https://upload.wikimedia.org/wikipedia/commons/a/a0/The_Boston_Consulting_Group_logo.svg"
+          alt="The Boston Consulting Group classic logo"
+          loading="lazy"
+        />
+      </div>
+    </div>
+    <div class="card-body">
+      <div class="card-sector">Consulting</div>
+      <div class="card-name">The Boston Consulting Group</div>
+      <div class="card-era">Serif wordmark, 1963 – 2018</div>
+      <p class="card-notes">
+        BCG used a single logo for 55 years — an elegant dark green serif
+        monogram with the full firm name. Needle-sharp serifs on the BCG
+        letterforms, "C" and "G" nearly identical. The 2018 rebrand replaced
+        it with a geometric sans-serif. This is the one designers remember.
+      </p>
+      <div class="card-links">
+        <a class="card-link primary" href="https://web.archive.org/web/19990101000000*/bcg.com" target="_blank" rel="noopener">Wayback ↗</a>
+        <a class="card-link" href="https://commons.wikimedia.org/wiki/File:The_Boston_Consulting_Group_logo.svg" target="_blank" rel="noopener">Wikimedia</a>
+        <a class="card-link" href="https://upload.wikimedia.org/wikipedia/commons/a/a0/The_Boston_Consulting_Group_logo.svg" target="_blank" rel="noopener">SVG ↓</a>
+      </div>
+    </div>
+  </article>
+
+  <!-- ── BOOZ ALLEN HAMILTON ────────────────── -->
+  <article class="card" data-sector="consulting">
+    <div class="logo-stage" style="background:#fff;">
+      <span class="era-badge">2000s era</span>
+      <div class="logo-svg-wrapper">
+        <img
+          src="https://upload.wikimedia.org/wikipedia/commons/8/83/Booz_Allen_Hamilton_logo.svg"
+          alt="Booz Allen Hamilton logo"
+          loading="lazy"
+        />
+      </div>
+    </div>
+    <div class="card-body">
+      <div class="card-sector">Consulting</div>
+      <div class="card-name">Booz Allen Hamilton</div>
+      <div class="card-era">Classic wordmark, 1990s – 2000s</div>
+      <p class="card-notes">
+        One of the oldest consulting firms, with roots to 1914. The 90s/00s
+        identity was a conservative navy-blue wordmark — minimal, institutional,
+        deliberately understated for a firm doing much of its work inside
+        government. The current mark was introduced after the 2008 split.
+      </p>
+      <div class="card-links">
+        <a class="card-link primary" href="https://web.archive.org/web/19990101000000*/boozallen.com" target="_blank" rel="noopener">Wayback ↗</a>
+        <a class="card-link" href="https://commons.wikimedia.org/wiki/File:Booz_Allen_Hamilton_logo.svg" target="_blank" rel="noopener">Wikimedia</a>
+        <a class="card-link" href="https://upload.wikimedia.org/wikipedia/commons/8/83/Booz_Allen_Hamilton_logo.svg" target="_blank" rel="noopener">SVG ↓</a>
+      </div>
+    </div>
+  </article>
+
+  <!-- ── SULLIVAN & CROMWELL ────────────────── -->
+  <article class="card" data-sector="legal">
+    <div class="logo-stage" style="background:#f5f3ee;">
+      <span class="era-badge">Historical logo</span>
+      <div class="logo-svg-wrapper">
+        <img
+          src="https://upload.wikimedia.org/wikipedia/commons/4/41/Sullivan_and_Cromwell_Logo_1.svg"
+          alt="Sullivan and Cromwell historical logo"
+          loading="lazy"
+        />
+      </div>
+    </div>
+    <div class="card-body">
+      <div class="card-sector">Legal</div>
+      <div class="card-name">Sullivan &amp; Cromwell</div>
+      <div class="card-era">Classic wordmark, 1990s – 2000s</div>
+      <p class="card-notes">
+        Founded 1879. Sullivan &amp; Cromwell's identity is a masterclass in
+        white-shoe restraint — no icon, no color beyond black, only a formal
+        serif wordmark. In the pre-web era, a law firm's stationery was its
+        brand, and S&amp;C's was impeccably typeset.
+      </p>
+      <div class="card-links">
+        <a class="card-link primary" href="https://web.archive.org/web/20000101000000*/sullcrom.com" target="_blank" rel="noopener">Wayback ↗</a>
+        <a class="card-link" href="https://commons.wikimedia.org/wiki/File:Sullivan_and_Cromwell_Logo_1.svg" target="_blank" rel="noopener">Wikimedia</a>
+        <a class="card-link" href="https://upload.wikimedia.org/wikipedia/commons/4/41/Sullivan_and_Cromwell_Logo_1.svg" target="_blank" rel="noopener">SVG ↓</a>
+      </div>
+    </div>
+  </article>
+
+</main>
+
+<footer>
+  <p>Logos sourced from <a href="https://commons.wikimedia.org" target="_blank" rel="noopener">Wikimedia Commons</a> &amp; <a href="https://web.archive.org" target="_blank" rel="noopener">Internet Archive</a>. For research &amp; design reference only.</p>
+  <p>All trademarks belong to their respective owners.</p>
+</footer>
+
+<script>
+  function filterCards(sector, btn) {
+    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+
+    const cards = document.querySelectorAll('#logo-grid .card');
+    cards.forEach(card => {
+      if (sector === 'all' || card.dataset.sector === sector) {
+        card.style.display = '';
+      } else {
+        card.style.display = 'none';
+      }
+    });
+  }
+</script>
+
+</body>
+</html>
